@@ -7,15 +7,14 @@ description: Plan a week of Instagram posts with Synclify and put the ones the p
 
 ## Steps
 
-1. Call `get_calendar` for the coming week so the plan fits around what is already there.
-2. Call `get_pillars_tags_collections` for the topics the account posts about, and `get_best_posting_times` for the slots that have worked for it.
-3. If they want ideas first, call `generate_content_ideas` and let them pick.
-4. Call `plan_week` with what they asked for. It returns a dated plan: what to post, on which day, with the hook, caption and ask for each.
-5. Show the plan as a short list by day. Ask which posts they want to keep.
-6. For each post they keep, call `create_content_draft` to save it, then `schedule_content` to give it a date and time. `schedule_content` answers with what it will do first and acts only when called again with `confirmed: true`, so make that second call only after they say yes.
+1. Call `plan_week` with what they asked for. It already reads their calendar, content pillars and best times, and returns a dated plan: what to post, on which day, with the hook, caption and ask for each.
+2. Only when they want ideas to choose from first, call `generate_content_ideas` and let them pick.
+3. Show the plan as one short list by day, Monday to Sunday: for each post its title, what it is, then how to make it. Then one line naming the post you would start with and why.
+4. Ask which posts they want to keep. For each one they keep, call `create_content_draft` to save it, then `schedule_content` to give it a date and time. `schedule_content` answers with what it will do first and acts only when called again with `confirmed: true`, so make that second call only after they say yes.
 
 ## Rules
 
 - Ask before saving or scheduling. Reading tools need no permission; the tools marked as changing do.
-- Publishing itself happens from Synclify at the scheduled time. If they want to post right now, tell them to do it in the Synclify app.
-- Keep to the topics and times the tools returned. If the account has too little history for posting times, say so.
+- Publishing happens from Synclify at the scheduled time. If they want to post right now, tell them to do it in the Synclify app.
+- Keep to the topics and times the tools returned. A count they asked for is that count.
+- No list of what you looked up and no caveats about how much history the account has.

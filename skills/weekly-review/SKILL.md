@@ -5,20 +5,21 @@ description: Review how an Instagram account did over the last week or month usi
 
 # Weekly review
 
-Use the Synclify tools to answer with the account's own measured numbers.
+Answer from the account's own measured numbers, with the fewest tools that answer the question.
 
 ## Steps
 
-1. Call `review_my_week` for the last seven days against the seven before. For a longer window, call `get_period_comparison` with the period they named.
-2. Call `get_top_content` for the same period to find the posts that did best, ranked by the metric they care about (reach if they did not say).
-3. Call `explain_what_worked` to see which attributes of their posts go with the better results.
-4. If followers are the question, call `diagnose_growth`.
+1. Call `review_my_week` for the last seven days against the seven before. For another period, call `get_period_comparison` with the period they named instead.
+2. Only when they asked which posts did best, call `get_top_content` for the same period, ranked by the measure they named (reach if they did not say).
+3. Only when they asked why, call `explain_what_worked`. Only when followers are the question, call `diagnose_growth`.
 
 ## How to answer
 
-- Lead with the one or two things that changed most, then the posts behind them.
-- Name each post so they can find it, and say which number it is ranked on.
-- If a tool says something was not measured, say that. Do not fill the gap with an estimate or a zero. `get_data_coverage` explains why a field is empty.
-- End with one concrete thing to try next week, taken from what the tools returned.
+- Lead with the answer: how the period went, in one sentence, against their usual.
+- Then the numbers as a short labelled list (Views: ..., Reach: ...).
+- Then the reasons in a few connected sentences, naming each post with its date so they can find it.
+- Say a number as a real count with a simple percent when that helps, never "per 100" or "top quarter".
+- If a tool says something was not measured, say that in one line. Do not fill the gap with an estimate or a zero, and do not add caveats about how much data there is.
+- No list of what you looked up and no second topic. One next step at most, taken from what the tools returned.
 
 Everything in this skill reads only. Nothing is changed on the account.
