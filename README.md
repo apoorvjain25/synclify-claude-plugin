@@ -1,6 +1,6 @@
 # Synclify for Claude
 
-Puts your whole Instagram in one place: content, DMs, brand deals, invoices, analytics. You ask, the assistant does it, and it checks with you before it changes anything.
+Puts your whole Instagram in one place: content, DMs, brand deals, invoices, analytics. You ask, the assistant does it, and it checks with you before it changes anything. Or let Autopilot run it for you, within the limits you set.
 
 This plugin connects Claude to your Synclify account and adds four skills for the jobs people do most often.
 
@@ -32,7 +32,7 @@ The skills in this plugin:
 
 The plugin declares one remote server, Synclify's own, at `https://app.synclify.ai/mcp/directory`. Claude sends you to Synclify to sign in and approve the connection. Nothing else is contacted, nothing is installed on your computer, and the plugin runs no scripts or hooks.
 
-Every tool is marked as either reading or changing. Reading tools only look at your account. Changing tools save drafts, plans, notes and settings, and ask you first before anything that leaves your workspace, such as scheduling a post. Publishing, sending messages and spending money are done in Synclify itself, where you can confirm and undo them.
+Every tool is marked as either reading or changing. Reading tools only look at your account. Changing tools save drafts, plans, notes and settings. Anything that posts, messages someone or spends asks you first, in the chat, and names the price before it spends: scheduling a post, posting an Autopilot post now, asking creators for quotes, sending a campaign plan for sign-off, or a deep read that uses agent actions or credits. It never messages anyone on its own. Some things stay in Synclify itself, such as sending an invoice or chasing a late payment.
 
 Video editing and AI image, video and voice generation are not part of this plugin. They are done in the Synclify app.
 
