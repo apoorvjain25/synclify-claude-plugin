@@ -14,7 +14,7 @@ This plugin connects Claude to your Synclify account and adds four skills for th
 Once it is connected you can ask Claude things like:
 
 - How did my reels do this week?
-- Which of my last ten posts brought the most followers?
+- Which of my reels went viral, and which were actually valuable?
 - Plan next week's posts around my three best topics.
 - Who still owes me money, and which deals are at risk?
 - What are the accounts I track doing that I am not?

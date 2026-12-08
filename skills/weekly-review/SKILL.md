@@ -10,7 +10,7 @@ Answer from the account's own measured numbers, with the fewest tools that answe
 ## Steps
 
 1. Call `review_my_week` for the last seven days against the seven before. For another period, call `get_period_comparison` with the period they named instead.
-2. Only when they asked which posts did best, call `get_top_content` for the same period, ranked by the measure they named (reach if they did not say).
+2. Only when they asked which posts did best, call `get_top_content` for the same period, ranked by the measure they named (reach if they did not say). When they ask which went viral and which were valuable, or for their hidden gems, call `query_posts` for the same period grouped by where each post landed: hit, hype, hidden gem or flop.
 3. Only when they asked why, call `explain_what_worked`. Only when followers are the question, call `diagnose_growth`.
 
 ## How to answer
